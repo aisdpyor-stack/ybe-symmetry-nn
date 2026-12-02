@@ -1,0 +1,33 @@
+{
+  "updated": "2026-12-02",
+  "files": [
+    {
+      "path": "notebooks/minimal_ybe_mlp_vs_symmetry_adapted.ipynb",
+      "original_filename": "minnimal_RBEMLP_versus_symmetry_adapeted_RBEMLP_comparison.ipynb",
+      "bytes": 176516,
+      "sha256": "130a911a02efee8eeb63f4216b91a7337454ffdab728e54f021052fa7de7fabc",
+      "git_blob_sha": "e6ebe6e7ddab994c569caf82805050c2c92abe5f"
+    },
+    {
+      "path": "slides/Using Group Symmetry to Help Neural Networks Solve the Yang-Baxter Equation.pptx",
+      "original_filename": "Using Group Symmetry to Help Neural Networks Solve the Yang-Baxter Equation.pptx",
+      "bytes": 1209984,
+      "sha256": "6487bc72a28fc1acc4fda448367f2e717b6a64e0824fe6ddf3283b421e66cf84",
+      "git_blob_sha": "8a2dbd185f44f08b08c50a37f05eceaa9f0929cf"
+    },
+    {
+      "path": "docs/Utilize ENN to solve YBE.pdf",
+      "original_filename": "Utilize ENN to solve YBE (1).pdf",
+      "bytes": 105763,
+      "sha256": "c5f5e426900e23461690d34fe20f13397d575f136f85e17c550bc99f3f723213",
+      "git_blob_sha": "6956722de5710c9703fce12de1b57e7e5c41dc0f"
+    },
+    {
+      "path": "references/The R-mAtrIx Net.pdf",
+      "original_filename": "r matrix .pdf",
+      "bytes": 2751874,
+      "sha256": "696becce2cb251b73cd10591434e0056a473efc0335623bab2571559c5321e9d",
+      "git_blob_sha": "ba819b19873b583cc3dc4339d71e173a244ee5a8"
+    }
+  ]
+}
