@@ -11,9 +11,9 @@
     {
       "path": "slides/Using Group Symmetry to Help Neural Networks Solve the Yang-Baxter Equation.pptx",
       "original_filename": "Using Group Symmetry to Help Neural Networks Solve the Yang-Baxter Equation.pptx",
-      "bytes": 1209984,
-      "sha256": "6487bc72a28fc1acc4fda448367f2e717b6a64e0824fe6ddf3283b421e66cf84",
-      "git_blob_sha": "8a2dbd185f44f08b08c50a37f05eceaa9f0929cf"
+      "bytes": 1057837,
+      "sha256": "b317f6dff429da5d7cec249854e2fd682a7978e74e682497eaf70f9bbe82d056",
+      "git_blob_sha": "66d55921bdc1c6b290fceedd0bbee47f296374c0"
     },
     {
       "path": "docs/Utilize ENN to solve YBE.pdf",

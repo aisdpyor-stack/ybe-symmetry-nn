@@ -1,0 +1,32 @@
+[
+  {
+    "model": "dense",
+    "mode": "full",
+    "loss_forward_backward_ms": 5.7331700110808015
+  },
+  {
+    "model": "dense",
+    "mode": "no_h",
+    "loss_forward_backward_ms": 4.1639599949121475
+  },
+  {
+    "model": "dense",
+    "mode": "repulsion",
+    "loss_forward_backward_ms": 5.179585004225373
+  },
+  {
+    "model": "basis",
+    "mode": "full",
+    "loss_forward_backward_ms": 7.616200018674135
+  },
+  {
+    "model": "basis",
+    "mode": "no_h",
+    "loss_forward_backward_ms": 3.6213750019669533
+  },
+  {
+    "model": "basis",
+    "mode": "repulsion",
+    "loss_forward_backward_ms": 5.001040012575686
+  }
+]

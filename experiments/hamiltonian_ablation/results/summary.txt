@@ -1,0 +1,52 @@
+Hamiltonian loss ablation: observed results
+CPU, one thread; symmetry-adapted model; 5000 steps per run.
+Modes change the learning objective, so raw total losses are not comparable.
+validation_total in raw metrics always includes the target H diagnostic, even when H was not trained.
+projective_error_mean uses the fixed original c=1 XXX target.
+learned_scale_projective_error uses the learned complex c for each run.
+Neither error alone establishes all physical constraints.
+
+full / seeds [42, 43, 44]
+  seconds: median=42.979656, range=[42.03555, 48.523896]
+  validation_ybe: median=0.0090625118, range=[0.0075744395, 0.010982587]
+  relative_ybe_mean: median=0.00089797942, range=[0.00063324859, 0.0013258806]
+  relative_ybe_max: median=0.024089331, range=[0.016826151, 0.044483259]
+  regularity: median=5.2722153e-05, range=[2.12987e-05, 8.0702332e-05]
+  hamiltonian: median=5.3011609e-05, range=[3.2385353e-05, 7.2054958e-05]
+  projective_error_mean: median=0.00095154584, range=[0.0007597782, 0.0011970478]
+  projective_error_max: median=0.0057980539, range=[0.0035793418, 0.010284776]
+  scalar_P_distance_mean: median=0.325784, range=[0.32550025, 0.32635868]
+  learned_scale_projective_error: median=0.00095195411, range=[0.00076128211, 0.0011965795]
+  seed 42: c=1-2.98023e-08i, d=-1.00001+7.20844e-07i
+  seed 43: c=0.999999+6.79679e-06i, d=-0.999988-1.17123e-05i
+  seed 44: c=0.999993-1.2517e-06i, d=-0.999994+3.14415e-06i
+
+no_h / seeds [42, 43, 44]
+  seconds: median=24.494974, range=[22.482287, 28.504802]
+  validation_ybe: median=0.0014156306, range=[0.00083522242, 0.0029513252]
+  relative_ybe_mean: median=0.00054065173, range=[0.00017508716, 0.0016819519]
+  relative_ybe_max: median=0.0058580521, range=[0.0017330921, 0.028420225]
+  regularity: median=9.8639748e-06, range=[7.3644228e-06, 1.7607448e-05]
+  hamiltonian: median=4.9555264, range=[4.4585457, 5.0003877]
+  projective_error_mean: median=0.34646451, range=[0.31625548, 0.37192833]
+  projective_error_max: median=0.78385508, range=[0.73975009, 0.81785661]
+  scalar_P_distance_mean: median=0.056995414, range=[0.025051342, 0.058246043]
+  learned_scale_projective_error: median=0.00053673843, range=[0.00019275754, 0.001326401]
+  seed 42: c=-0.0679772+0.0223265i, d=0.238983-0.102304i
+  seed 43: c=0.0396354-0.159325i, d=-0.0633832-0.147395i
+  seed 44: c=-0.152414+0.0697008i, d=0.0599272-0.27762i
+
+repulsion / seeds [42, 43, 44]
+  seconds: median=31.454121, range=[28.130503, 31.539761]
+  validation_ybe: median=0.0026867297, range=[0.0011562878, 0.003741211]
+  relative_ybe_mean: median=0.00060974562, range=[0.00018647074, 0.0044438024]
+  relative_ybe_max: median=0.0046530054, range=[0.001801856, 0.49111477]
+  regularity: median=1.5414278e-05, range=[1.099719e-05, 1.7929762e-05]
+  hamiltonian: median=5.4552488, range=[5.2751579, 5.6910834]
+  projective_error_mean: median=0.41191584, range=[0.34711438, 0.44513544]
+  projective_error_max: median=0.86305577, range=[0.78130132, 0.8894034]
+  scalar_P_distance_mean: median=0.15425298, range=[0.13859174, 0.15665509]
+  learned_scale_projective_error: median=0.00081716652, range=[0.00035626342, 0.0041654692]
+  seed 42: c=-0.272148+0.288361i, d=0.110926-0.150585i
+  seed 43: c=0.00253212-0.464217i, d=0.0163632-0.137314i
+  seed 44: c=-0.403075+0.199101i, d=0.0379091-0.22609i

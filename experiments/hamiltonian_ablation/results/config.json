@@ -1,0 +1,13 @@
+{
+  "steps": 5000,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "rep_weight": 0.1,
+  "rep_scale": 0.01,
+  "device": "cpu",
+  "torch": "2.15.0+cpu",
+  "threads": 1
+}

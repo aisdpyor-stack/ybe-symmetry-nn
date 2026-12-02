@@ -42,7 +42,7 @@ The current notebook uses a shared `1 → 50 → 50` hidden backbone for both mo
 
 The notebook preserves the original run outputs and plot. The plotted interval extends beyond the training region and includes $u=-1$, where the chosen analytic normalization is singular. Near-boundary extrapolation should therefore be evaluated separately from the reported in-domain error.
 
-The slides also summarize a separate three-seed CPU ablation of the Hamiltonian loss. Its scripts and checkpoints are not part of this materials upload.
+The slides also summarize a separate three-seed CPU ablation of the Hamiltonian loss. The [experiment folder](experiments/hamiltonian_ablation/README.md) contains its AI-assisted implementation, reproduction commands, raw results, training traces, and nine checkpoints. See the [update reports](docs/updates/2026-12-02.md) for upload history and validation.
 
 ## Run the notebook
 
@@ -53,6 +53,16 @@ python -m pip install -r requirements.txt
 ```
 
 Use a Python 3 Jupyter kernel and run the code cell. The notebook automatically selects CUDA when available and otherwise uses CPU. It trains both models and writes `ybe_comparison_results.png` into the working directory. Saved outputs document the supplied run; rerunning uses the installed package versions and available hardware.
+
+## Reproduce the Hamiltonian-loss ablation
+
+```bash
+cd experiments/hamiltonian_ablation
+python ybe_h_ablation.py --steps 5000 --seeds 42 43 44 --out reproduced_results
+python summarize_h_ablation.py reproduced_results
+```
+
+The archived results were generated on CPU with one PyTorch thread. Their projective-error definition differs from the original notebook metric. See the experiment README for the exact losses and interpretation.
 
 ## Next steps
 

@@ -1,0 +1,80 @@
+Hamiltonian loss ablation: experiment specification
+
+Models: symmetry-adapted shared-trunk MLP, 1-50-50-4 real outputs, R=aI+bP.
+Seeds: 42,43,44. Identical initialization per seed across the three loss modes.
+Training: 5000 optimizer steps, batch64, paired random sample streams within seed.
+u,v,u-v in [-0.8,0.8]. Adam lr=.001, same plateau scheduler policy per objective.
+Mode order rotates across seeds; same software/device/thread setting.
+Timing excludes final diagnostic evaluation, which still computes derivatives.
+
+full: L_YBE + L_reg + L_H.
+no_h: L_YBE + L_reg.
+repulsion: L_YBE + L_reg + .1 exp(-D²/.01).
+
+D² is the mean normalized squared Frobenius distance of R(u) from its
+projection onto the scalar-P line, at anchors u=-.8,-.4,.4,.8.
+For each matrix, projection coefficient is <P,R>/4, using the complex
+Frobenius inner product. This avoids mistaking f(u)P for a nontrivial model.
+The repulsion is derivative-free. It is a new, explicit choice for this test,
+not a claim to reproduce the paper's Hamiltonian-based repulsion.
+Weight/scale are fixed exploratory choices, not a tuned optimum.
+It discourages the scalar-P family, but does not guarantee global avoidance.
+In particular, the squared-distance gradient vanishes exactly on that family.
+
+Important interpretation:
+SU(2) invariance implies H=a'(0)P+b'(0)I. It does not enforce a'(0)=1,
+b'(0)=-1, reality, or Hermiticity. Deleting L_H changes the specified problem.
+Even regularity plus YBE admits R=P and R=f(u)P, f(0)=1.
+Regularity rules out a globally zero matrix, but does not exclude scalar-P.
+Repulsion excludes no specific nontrivial scale c or identity shift d.
+
+Evaluation:
+Independent 1024 held-out YBE pairs and 401-point spectral grid.
+Absolute/relative YBE residual, R(0) error, target H error, target XXX
+projective error, and left/right extrapolation errors are saved.
+H=cP+dI: c=<P-I/2,H>/3 and d=(tr(H)-c tr(P))/4.
+Compare predicted R additionally with P+c*u*I after pointwise complex scalar
+alignment. This diagnostic asks whether a different spectral scale was learned;
+it does not establish exact YBE or analyticity, nor validate all other physics.
+
+Sanity checks passed:
+Known exact normalized XXX gives c=1,d=-1, learned-scale error about 5e-8.
+R=P receives repulsion .1. R=0 has regularity penalty 4.
+No JVP is called in the no_h or repulsion TRAINING losses.
+
+CPU fixed-input timing, loss forward+backward, one thread:
+dense full 5.733ms, no_h 4.164ms, repulsion 5.180ms.
+basis full 7.616ms, no_h 3.621ms, repulsion 5.001ms.
+These are warmed-up microbenchmarks. Whole-run timing also includes sampling,
+optimizer, scheduling and metric transfers. No GPU claim is made.
+
+Running in Colab (place both scripts in the same directory):
+!python ybe_h_ablation.py --steps 5000 --seeds 42 43 44 --out h_ablation
+Requires ybe_review_run.py, torch, matplotlib, numpy.
+
+Potential follow-up preserving the target H without derivative loss:
+R(u)=P+u(I-P)+u²[A(u)I+B(u)P].
+This enforces R(0)=P and PR'(0)=P-I identically and needs no JVP in training.
+It is a distinct architecture experiment, not included in these three modes.
+Its optimization behavior must be tested rather than assumed superior.
+
+已完成结果（2026-11-30）
+
+9 次训练均已完成：三个随机种子，每种损失 5000 步。
+中位训练耗时：full 42.98 秒；no_h 24.49 秒；repulsion 31.45 秒。
+相对 full，后两者分别减少约 43% 和 27% 耗时。
+独立点对绝对 YBE 残差中位数：.009063、.001416、.002687。
+同一固定 XXX 目标的 projective error 均值之中位数：.09515%、34.646%、41.192%。
+按各自学到的复谱尺度 c 比较，同族解析表达式的误差：.09520%、.05367%、.08172%。
+这些是“逐点对齐后相对矩阵误差的均值”，与用户原始 R00 比值全网格误差不同。
+
+解释：用户关于导数训练开销的猜测获得支持。
+删除 L_H 后较低的 YBE 并不意味着更准确地复现原目标；现在模型可自由选择 H=cP+dI。
+例如 seed42 的 c：full约1；no_h约-.068+.022i；repulsion约-.272+.288i。
+repulsion 确实增大了远离 scalar-P 家族的距离，但没有固定 c=1,d=-1。
+若任务是搜索非平凡 SU(2) 解，此结果支持尝试该方案；若任务是复现固定 H，则不能直接替代。
+复 c、d 还可能对应非厄米 H；当前 repulsion 没有强制厄米性。
+低均值残差不保证所有点准确：repulsion seed42 的最大相对 YBE 残差约49%，需保留该诊断。
+该测试没有进行 repulsion 超参数搜索，也不声称找到最优方案或精确新解。
+
+完整数据、权重、损失历史、配置、图和摘要见 h_ablation 目录。

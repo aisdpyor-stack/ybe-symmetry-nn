@@ -1,0 +1,137 @@
+{
+  "archived_on": "2026-12-02",
+  "files": [
+    {
+      "path": "experiments/hamiltonian_ablation/ybe_h_ablation.py",
+      "bytes": 7118,
+      "git_blob_sha": "7efa8fee24a1a1b90a560e665a09eb63724b11a3",
+      "sha256": "51990ff72cb8cc283f14355bfbd091620183d848885c8bea83f3fc73c417678e"
+    },
+    {
+      "path": "experiments/hamiltonian_ablation/ybe_review_run.py",
+      "bytes": 10495,
+      "git_blob_sha": "a511495506350d6bee72002cf3edbfe1475c5384",
+      "sha256": "187838bd039ef4209350c67d0138c847b8bed748da1ded49f2962e2f7a0eec32"
+    },
+    {
+      "path": "experiments/hamiltonian_ablation/summarize_h_ablation.py",
+      "bytes": 1601,
+      "git_blob_sha": "d6d7464b92d71383ec8c81367147ed2b233e8d69",
+      "sha256": "09dc2f712dce5b99a4201edc38126e609ebc3d291a88dcf73f622378abee5011"
+    },
+    {
+      "path": "experiments/hamiltonian_ablation/README.md",
+      "bytes": 5839,
+      "git_blob_sha": "950b48c44705a62101edb59dfc4bc0345c1a58b5",
+      "sha256": "fdde078ea06974323c66ebfbce13bae9f650030bd7c01966d30ad9e156b70668"
+    },
+    {
+      "path": "experiments/hamiltonian_ablation/notes.txt",
+      "bytes": 4668,
+      "git_blob_sha": "7fd41a59acd503e0b72ace25410a881d4c112b1d",
+      "sha256": "adf9b4f47d83d258568434e8af70e52c28956acfa938471848aebcc182c4fd52"
+    },
+    {
+      "path": "experiments/hamiltonian_ablation/environment.freeze.txt",
+      "bytes": 387,
+      "git_blob_sha": "b03e9010739fecfbb2b5c9294a81e88736015247",
+      "sha256": "498e1fea289e85728012e2d2acfd1482c76d6f6c4362d78c9bf8d7ff4aed43a6"
+    },
+    {
+      "path": "experiments/hamiltonian_ablation/results/config.json",
+      "bytes": 174,
+      "git_blob_sha": "cd7dacddc15687a17a852bc94f9489aa32447cdb",
+      "sha256": "2547e7818da1b060e3e4eff37a473594241f3677ca2360ffc5e85c93d343d423"
+    },
+    {
+      "path": "experiments/hamiltonian_ablation/results/metrics.json",
+      "bytes": 13639,
+      "git_blob_sha": "1fa2fc20dca2efcd6456b7da53da0861283202d3",
+      "sha256": "8c37700f83d9dd19f51f213fc6cd74e58276fbe518d8aed1f13fe5dc0722db18"
+    },
+    {
+      "path": "experiments/hamiltonian_ablation/results/metrics.csv",
+      "bytes": 5618,
+      "git_blob_sha": "e30b22b7e564acfdebfd752185f4a5a35d8ef731",
+      "sha256": "b1add0f145321b3242102cbcab90ee6b3ce11d255201ef7bd1b2b57177baaeb6"
+    },
+    {
+      "path": "experiments/hamiltonian_ablation/results/summary.txt",
+      "bytes": 3353,
+      "git_blob_sha": "965517dff1295d30e17ebfaede0488e68115872d",
+      "sha256": "55b888183088cb453b2137789e3a9510b4b29c432a96c9ad1d50a86b9185ae12"
+    },
+    {
+      "path": "experiments/hamiltonian_ablation/results/timing.json",
+      "bytes": 652,
+      "git_blob_sha": "3837b34d483a9b9f67314ef220616840911918b3",
+      "sha256": "5a605291754c529ab422a6e40b8e0fcaf87380c44afa26cc9b24abb26a17988e"
+    },
+    {
+      "path": "experiments/hamiltonian_ablation/results/traces.json",
+      "bytes": 3877305,
+      "git_blob_sha": "5f123796b36ca6f3d13b43703036170e09298099",
+      "sha256": "a2ffa6b42f25496400a2299fbfc9a8f1331649fa447ed0de22ff37bc36330d8e"
+    },
+    {
+      "path": "experiments/hamiltonian_ablation/results/ablation.png",
+      "bytes": 145259,
+      "git_blob_sha": "bc00dd77b1a5b6c528ffe00358648561c7600377",
+      "sha256": "b3f7eb8e7c8d18f06100001c7029d0c2c584018b7bc9bef9c3eb2f9a0676c025"
+    },
+    {
+      "path": "experiments/hamiltonian_ablation/results/42_full.pt",
+      "bytes": 14421,
+      "git_blob_sha": "f0bfba86a58a04a45b1fe40ead300e48ac27d39e",
+      "sha256": "28cb741ba3d45bbbd72f3fe0199a16abab89e7065cdeb89daae7b6f6761bb6e8"
+    },
+    {
+      "path": "experiments/hamiltonian_ablation/results/42_no_h.pt",
+      "bytes": 14421,
+      "git_blob_sha": "d3c9b5b6e4fbb293271ee8da590aba899534c4c1",
+      "sha256": "ad2f757e8b787ecb2abde29bd348918aaf53d9be301bd48d6ebc7b403997d043"
+    },
+    {
+      "path": "experiments/hamiltonian_ablation/results/42_repulsion.pt",
+      "bytes": 14481,
+      "git_blob_sha": "b68e9fffcd8502be3494a2bcc3b64e82fded063a",
+      "sha256": "4d2cf977ef2c9b954900f1c60b685046b3b617080762b98df1b88393726a7b51"
+    },
+    {
+      "path": "experiments/hamiltonian_ablation/results/43_full.pt",
+      "bytes": 14421,
+      "git_blob_sha": "a44c803673297b81c535e08e2f14bd4574597bdc",
+      "sha256": "d602f8550a08456199e85453f0e697cf41f9542c440097b4183434d0b62a2fed"
+    },
+    {
+      "path": "experiments/hamiltonian_ablation/results/43_no_h.pt",
+      "bytes": 14421,
+      "git_blob_sha": "a92c328c8d4f51c327c0e9ce74aadeac0d68a787",
+      "sha256": "d49112bbb19e6faed9761928238f2c6db6bb4caf424fa1736929bfea8ad46192"
+    },
+    {
+      "path": "experiments/hamiltonian_ablation/results/43_repulsion.pt",
+      "bytes": 14481,
+      "git_blob_sha": "280760f75c5061b6fa0bbf4a224172ab2f5de158",
+      "sha256": "03b9e535d4e18a9439d070fb184a0dbee753ac6170bbfc8fbe2b7587038082d7"
+    },
+    {
+      "path": "experiments/hamiltonian_ablation/results/44_full.pt",
+      "bytes": 14421,
+      "git_blob_sha": "374d8bf3be635cf3ae1194701026e35374192bda",
+      "sha256": "e1b4cfa75ef789c8fded0568886cd487b48ed81adc17ddeed308fb715ff454cc"
+    },
+    {
+      "path": "experiments/hamiltonian_ablation/results/44_no_h.pt",
+      "bytes": 14421,
+      "git_blob_sha": "63e7567175ed8845c38237bb8ce9191c89036cbb",
+      "sha256": "955a7bbbacda4b0329dcbeff98efb6615ccd6ccd2d110f392b0c8862fa42f42d"
+    },
+    {
+      "path": "experiments/hamiltonian_ablation/results/44_repulsion.pt",
+      "bytes": 14481,
+      "git_blob_sha": "af4e1aed59e82ac6d12d17c6cc0ba718b274815c",
+      "sha256": "1bbd34551cb56802d7ef88052d5e111f346bf91cfc74634b000bf8896c2fbd06"
+    }
+  ]
+}
